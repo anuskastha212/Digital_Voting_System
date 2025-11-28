@@ -1,4 +1,4 @@
-const Candidate = require('../models/Candidate.js');
+const Candidate = require('../models/candidate.js');
 const bcrypt = require('bcrypt');
 const mongoose = require('mongoose');
 const paginate = require('../utils/paginate.js');
